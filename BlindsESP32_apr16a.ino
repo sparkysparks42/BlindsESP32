@@ -44,12 +44,12 @@ Released under the MIT License (see LICENSE).
 
 // Magnet (reed) sensor inputs, one per motor. Used to detect when a motor has
 // stopped turning (stall / end of travel).
-#define MAGL 32   // sensor for motor 2 (left), moved off GPIO12 for pull-up/strap safety
-#define MAGR 14   // sensor for motor 1 (right)
+#define MAGL 14   // sensor for motor 2 (left), moved off GPIO12 for pull-up/strap safety
+#define MAGR 32   // sensor for motor 1 (right)
 
 // motor direction (the driver always runs at full speed)
-#define BLIND_UP 1
-#define BLIND_DOWN (-1)
+#define BLIND_UP (-1)
+#define BLIND_DOWN (-BLIND_UP)
 
 // maximum run time per motor; a motor normally stops earlier, when its sensor
 // shows it has stalled at the end of travel
