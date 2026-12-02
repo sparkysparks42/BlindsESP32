@@ -36,3 +36,8 @@ Thumbs.db
 /PCB/preview
 /PCB/schematic_preview/
 /PCB/review/BlindsController.svg
+
+# CAD
+*.stl
+*.zip
+
